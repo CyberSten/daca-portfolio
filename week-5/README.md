@@ -16,13 +16,13 @@ Luua UrbanStyle müügiandmete põhjal Power BI dashboard.
 5. Müügikoha filtrit.
 
 ## Failid
-- `urbanstyle_week5_dashboard_sten.pbix` – Power BI dashboard.
-- `dashboard_screenshot.png` – dashboard'i ekraanipilt.
+- `urbanstyle_week5_dashboard_sten.pbix` – Power BI individuaalne dashboard.
+- `dashboard_screenshot.png` – individuaalse dashboard'i ekraanipilt.
 
 ## Tulemus
 Valmis interaktiivne Power BI dashboard, mis võimaldab analüüsida müügitulemusi kuupäeva ja müügikoha järgi.
 
-
+---
 
 # Week 5 Grupitöö – UrbanStyle tegevjuhi dashboard
 
@@ -53,5 +53,5 @@ UrbanStyle kogumüügitulu valitud perioodil on ligikaudu 2,90 miljonit eurot. 2
 Pärast 2025. aasta veebruari esineb andmetes ebatavaliselt suuri müügitulu langusi. Seetõttu jäeti hilisem periood dashboard'i analüüsist välja.
 
 ## Failid
-- `urbanstyle_week5_dashboard_sten_CEO.pbix` – Power BI dashboard.
-- `dashboard_screenshot.png` – dashboard'i ekraanipilt.
+- `urbanstyle_week5_dashboard_sten_CEO.pbix` – tegevjuhi dashboard.
+- `dashboard_screenshot_CEO.png` – tegevjuhi dashboard'i ekraanipilt.
