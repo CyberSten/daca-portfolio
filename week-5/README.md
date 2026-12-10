@@ -22,7 +22,7 @@ Luua UrbanStyle müügiandmete põhjal Power BI dashboard.
 ## Tulemus
 Valmis interaktiivne Power BI dashboard, mis võimaldab analüüsida müügitulemusi kuupäeva ja müügikoha järgi.
 
---Grupitöö--
+_________________________________________________________________________________________________________________________
 
 # Week 5 Grupitöö – UrbanStyle tegevjuhi dashboard
 
