@@ -21,3 +21,29 @@ Luua UrbanStyle müügiandmete põhjal Power BI dashboard.
 
 ## Tulemus
 Valmis interaktiivne Power BI dashboard, mis võimaldab analüüsida müügitulemusi kuupäeva ja müügikoha järgi.
+
+
+# Week 5 Grupitöö – UrbanStyle tegevjuhi dashboard
+
+## Eesmärk
+Luua tegevjuhi Kristi jaoks ülevaatlik müügidashboard, mis näitab ettevõtte müügitulu, klientide arvu ja müügitulu kasvu.
+
+## Andmeallikad
+- `public.sales`
+- `public.customers`
+
+Andmed pärinevad Supabase andmebaasist.
+
+## Dashboard sisaldab
+1. Kogu müügitulu (€).
+2. Klientide arv.
+3. Müügitulu kasv (%).
+4. Igakuine müügitulu trend ajavahemikus 01.01.2023–28.02.2025.
+
+## Äritõlgendus
+
+### Müügitulu trend
+UrbanStyle müügitulu kasvas 2024. aastal võrreldes 2023. aastaga ligikaudu 19%. Müügis on näha hooajalisust: suvekuud ja detsember on tugevamad, aasta algus nõrgem.
+
+### KPI näitajad
+UrbanStyle kogumüügitulu valitud
